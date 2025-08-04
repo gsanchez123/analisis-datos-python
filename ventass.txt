@@ -1,0 +1,4 @@
+Fecha,Producto,Cantidad,Precio
+2025-07-01,Zapato,3,50
+2025-07-02,Remera,5,20
+2025-07-03,Pantalón,2,35
